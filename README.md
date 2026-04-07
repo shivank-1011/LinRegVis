@@ -20,4 +20,4 @@ A Streamlit app to visualize and interact with linear regression.
 - Real-time model updates and statistics.
 - Sample data display.
 
-Developed by Antigravity 🚀
+https://linearrregressionvisualizer.streamlit.app/
